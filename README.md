@@ -1,4 +1,4 @@
-# InSAR deformation data for the Jurong and Liyang pumped-storage hydropower plants
+# InSAR deformation data for the Jurong and Liyang pumped-storage hydropower dams
 
 
 This dataset accompanies the manuscript *Deformation Signatures of Pumped-Storage Dams Across Engineering Stages: Insights from Decadal InSAR Observations*.
