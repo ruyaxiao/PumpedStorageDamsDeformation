@@ -14,7 +14,7 @@ Ascending-track Sentinel-1 observations cover the Jurong (JR) and Liyang (LY) pu
 
 ## Processing software
 
-We used [DSIPro 2.0] developed by Prof. Mi Jiang (https://faculty.csu.edu.cn/jiangmi/zh_CN/index.htm) for distributed scatterer (DS) processing. Prof. Jiang began developing DSIPro at [Sun Yat-sen University](https://sges.sysu.edu.cn/geodesy/en/article/198) and continued its development at Central South University.
+We used [DSIPro 2.0] developed by Prof. Mi Jiang (https://faculty.csu.edu.cn/jiangmi/zh_CN/index.htm) for distributed scatterer (DS) processing. Prof. Jiang began developing DSIPro at [Sun Yat-sen University] and continued its development at Central South University.
 
 We used [StaMPS (Stanford Method for Persistent Scatterers)](https://github.com/dbekaert/StaMPS) developed by Prof. Andy Hooper for PS processing, phase unwrapping and deformation time-series analysis. Prof. Hooper led the development of StaMPS, which began at Stanford University.
 
