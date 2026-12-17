@@ -32,7 +32,7 @@ We used [StaMPS (Stanford Method for Persistent Scatterers)](https://github.com/
 | `LYL1.csv`, `LYL2.csv` | Displacement time series for two points at the LiYang Lower reservoir | Fig. 9b |
 | `LY01.csv`–`LY04.csv` | Displacement time series for four points in the area surrounding the LiYang plant | Fig. 9b |
 
-White circles in Figs. 6a and 6b mark the representative points at Liyang and Jurong, respectively.
+White circles in Figs. 6a and 6b mark the representative points at Liyang and Jurong, respectively. All results were rounded to two decimal places.
 
 ## 📋 Data fields
 
